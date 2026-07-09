@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moaz Ahmed — Web Developer</title>
+  <meta name="description" content="Moaz Ahmed — Freelance web developer specializing in responsive, modern web applications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="rail-toggle" id="railToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+    <span class="icon icon-moon" aria-hidden="true">☾</span>
+    <span class="icon icon-sun" aria-hidden="true">☀</span>
+  </button>
+
+  <div class="layout">
+
+    <aside class="rail" id="rail">
+      <div class="rail-top">
+        <img src="moaz.jpg" alt="Portrait of Moaz Ahmed" class="portrait">
+        <h1>Moaz Ahmed</h1>
+        <p class="role">Web Developer</p>
+        <div class="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to new roles
+        </div>
+      </div>
+
+      <nav class="rail-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="rail-facts">
+        <div class="fact"><span class="num">2.5</span><span class="lbl">yrs freelance dev</span></div>
+        <div class="fact"><span class="num">3</span><span class="lbl">shipped projects</span></div>
+        <div class="fact"><span class="num">1.4</span><span class="lbl">yrs client-facing roles</span></div>
+      </div>
+
+      <a href="#contact" class="btn-solid rail-cta">Get in touch</a>
+    </aside>
+
+    <main>
+
+      <section class="hero" id="top">
+        <p class="eyebrow mono">// portfolio.init()</p>
+        <h2>I build web apps that <em>ship</em> —<br>not just ones that render.</h2>
+        <p class="lead">Diploma in AI-powered web design. Comfortable across the stack that matters for
+          small teams: semantic HTML, considered CSS, and JavaScript that doesn't get in its own way —
+          then out the door to production, not left in a folder.</p>
+      </section>
+
+      <section id="about">
+        <p class="eyebrow mono">01 — about</p>
+        <h3>Where the code meets the client.</h3>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a freelance web developer who specializes in building responsive, user-friendly
+              websites with modern front-end tools. I care about a page loading fast and looking
+              deliberate on every screen size, not just the designer's laptop.</p>
+            <p>Before development, I spent time in telesales and sales roles — which turned out to be
+              useful training for client work: explaining technical trade-offs in plain language,
+              managing scope, and not disappearing after a project ships.</p>
+            <p>Outside client work, I explore new tools and contribute to open-source when I can.</p>
+          </div>
+          <div class="skills">
+            <h4 class="mono">Stack</h4>
+            <ul class="skill-list">
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>Responsive / mobile-first UI</li>
+              <li>Git &amp; Vercel deployment</li>
+              <li>Client communication</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="rule" aria-hidden="true"></div>
+
+      <section id="experience">
+        <p class="eyebrow mono">02 — experience</p>
+        <h3>The track record so far.</h3>
+        <ul class="timeline">
+          <li>
+            <div class="tl-when mono">2.5 yrs</div>
+            <div class="tl-body">
+              <h4>Freelance Web Developer</h4>
+              <p>Independent — designing and shipping responsive websites and small web
+                applications for individual clients, end to end.</p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when mono">1 yr</div>
+            <div class="tl-body">
+              <h4>Call Center &amp; Telesales</h4>
+              <p>Handled inbound and outbound client conversations daily — the root of a
+                habit that carries over directly into client-facing dev work.</p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-when mono">4 mo</div>
+            <div class="tl-body">
+              <h4>Sales</h4>
+              <p>Direct sales experience — reading what a customer actually needs before
+                proposing a solution.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <div class="rule" aria-hidden="true"></div>
+
+      <section id="projects">
+        <p class="eyebrow mono">03 — projects</p>
+        <h3>Shipped, not just designed.</h3>
+
+        <article class="project">
+          <div class="project-info">
+            <h4>Levain Bakery Website</h4>
+            <p>A premium, fully responsive site for a high-end bakery brand — dark-themed UI,
+              a live daily menu, and a pre-order flow built to convert. Tuned for smooth motion
+              and clean typography across every device.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Vercel</span>
+            </div>
+            <a href="https://levain-local.vercel.app/" target="_blank" rel="noopener" class="btn-line">View live site →</a>
+          </div>
+          <div class="project-log mono" aria-hidden="true">
+            <div class="log-line"><span class="prompt">$</span> git push origin main</div>
+            <div class="log-line dim">Building…</div>
+            <div class="log-line ok">✓ build completed in 3.8s</div>
+            <div class="log-line ok">✓ deployed — levain-local.vercel.app</div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-info">
+            <h4>Flowline — Team Task Console</h4>
+            <p>A task-management web app built for small teams: kanban board with drag-and-drop,
+              a list view, per-project filtering, and a live dashboard tracking overdue and
+              completed work.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+            </div>
+            <a href="#contact" class="btn-line">Ask for a walkthrough →</a>
+          </div>
+          <div class="project-log mono" aria-hidden="true">
+            <div class="log-line"><span class="prompt">$</span> npm run build</div>
+            <div class="log-line dim">Compiling views…</div>
+            <div class="log-line ok">✓ board, list, dashboard ready</div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-info">
+            <h4>Portfolio Site for a Freelance Designer</h4>
+            <p>A lightweight personal portfolio built for a freelance design client — case-study
+              layout, project grid, and a contact flow designed to turn visits into inquiries.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span>
+            </div>
+            <a href="#contact" class="btn-line">Ask for a walkthrough →</a>
+          </div>
+          <div class="project-log mono" aria-hidden="true">
+            <div class="log-line"><span class="prompt">$</span> git push origin main</div>
+            <div class="log-line ok">✓ handed off to client</div>
+          </div>
+        </article>
+      </section>
+
+      <div class="rule" aria-hidden="true"></div>
+
+      <section id="contact">
+        <p class="eyebrow mono">04 — contact</p>
+        <h3>Hiring, or have a project?</h3>
+        <p class="lead" style="margin-bottom:32px;">Send a note directly, or use the form — either
+          reaches me the same day.</p>
+
+        <div class="contact-grid">
+          <div class="contact-direct">
+            <a href="mailto:your.email@example.com" class="contact-link">
+              <span class="mono">Email</span>
+              your.email@example.com
+            </a>
+            <a href="tel:+201000000000" class="contact-link">
+              <span class="mono">Phone</span>
+              +20 100 000 0000
+            </a>
+            <a href="#" class="contact-link">
+              <span class="mono">GitHub</span>
+              github.com/moazahmed
+            </a>
+            <p class="edit-note">Replace these placeholders with your real email, number, and GitHub link before publishing.</p>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your name" required aria-label="Your name">
+            <input type="email" placeholder="Your email" required aria-label="Your email">
+            <textarea placeholder="What are you hiring for?" required aria-label="Message"></textarea>
+            <button type="submit" class="btn-solid">Send message</button>
+            <p class="form-msg" id="formMsg"></p>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2026 Moaz Ahmed. Built by hand, shipped on purpose.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
